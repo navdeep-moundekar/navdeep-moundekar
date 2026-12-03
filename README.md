@@ -146,16 +146,7 @@ Entry-level AI/ML Engineer or Data Analyst role in a product-driven team
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="assets/stats.svg" alt="GitHub stats" />
-  <img height="170" src="assets/top-langs.svg" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=navdeep-moundekar&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9c9&dates=8b949e" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="assets/contributions.svg" alt="Contribution graph" width="100%" />
 </p>
 
 <br/>
@@ -167,6 +158,6 @@ Entry-level AI/ML Engineer or Data Analyst role in a product-driven team
   <a href="https://www.duolingo.com/profile/Navdeep_20"><img src="https://img.shields.io/badge/Follow%20me%20on%20Duolingo-000000?style=for-the-badge&logo=duolingo&logoColor=white" alt="Follow on Duolingo" /></a>
 </p>
 
-<p align="center"><i>"Code is like humor. When you have to explain it, it's bad."</i></p>
+<p align="center"><i>"Collecting and Transforming raw data into clear, interactive visuals."</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:434343,100:000000&height=120&section=footer" width="100%" alt="footer" />
