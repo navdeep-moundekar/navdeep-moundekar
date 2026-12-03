@@ -146,7 +146,10 @@ Entry-level AI/ML Engineer or Data Analyst role in a product-driven team
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=navdeep-moundekar&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9c9&dates=8b949e" alt="GitHub streak" />
+  <img
+    src="https://streak-stats.demolab.com/?user=navdeep-moundekar&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9c9&dates=8b949e&timezone=Asia%2FKolkata&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false"
+    alt="GitHub Stats: Total Contributions, Current Streak, Longest Streak"
+  />
 </p>
 
 <br/>
