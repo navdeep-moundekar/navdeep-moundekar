@@ -137,9 +137,7 @@ Entry-level AI/ML Engineer or Data Analyst role in a product-driven team
   <a href="https://github.com/navdeep-moundekar?tab=repositories"><img src="https://img.shields.io/badge/View%20All%20Repositories-000000?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" /></a>
 </p>
 
-<!-- REPOS:START -->
-<p align="center"><i>Loading my repositories... this list refreshes automatically.</i></p>
-<!-- REPOS:END -->
+<p align="center"><i>Everything I build and practise lives on my GitHub – come take a look.</i></p>
 
 <br/>
 
@@ -147,7 +145,7 @@ Entry-level AI/ML Engineer or Data Analyst role in a product-driven team
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=navdeep-moundekar&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9c9&dates=8b949e&timezone=Asia%2FKolkata&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false"
+    src="https://streak-stats.demolab.com/?user=navdeep-moundekar&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9c9c9&dates=8b949e&locale=en"
     alt="GitHub Stats: Total Contributions, Current Streak, Longest Streak"
   />
 </p>
