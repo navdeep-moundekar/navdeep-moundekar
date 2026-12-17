@@ -7,29 +7,98 @@
   <a href="https://www.duolingo.com/profile/Navdeep_20">Duolingo</a>
 </p>
 
-I’m a **B.Tech student in Computer Technology** at Priyadarshini College of Engineering in Nagpur, India. I graduate in **2027**.
+I build **Java tools and AI applications** that help people search files, check sources and work with data. I’m based in Nagpur, India, and open to **internships and entry-level roles**.
 
-I build Java tools and machine learning applications. I’m looking for **internships and entry-level roles** in software development, AI, and data analytics.
+## Education
 
-## Live projects
+**Priyadarshini College of Engineering (RTMNU)** · Nagpur, India  
+*B.Tech in Computer Technology* · 2023–2027 · CGPA 7.25
 
-**LeadFlow AI** &nbsp; [Live demo](https://leadflow-ai-gb9h.onrender.com/) · [Code](https://github.com/navdeep-moundekar/LeadFlow-AI)  
-I built a FastAPI dashboard that ranks sales leads by conversion probability. My random forest model scored [0.861 ROC-AUC](https://github.com/navdeep-moundekar/LeadFlow-AI/blob/main/artifacts/metrics.json) on 1,848 held-out records.
+## Projects
 
-**ThinkWise AI** &nbsp; [Live demo](https://thinkwiseai-gilt.vercel.app/) · [Code](https://github.com/navdeep-moundekar/ThinkWise-AI)  
-A research assistant that turns PDFs and web sources into structured briefs. Readers can trace a claim back to a document page or web reference.
+### Winter AI | Conversational AI assistant
 
-**Atmos World Weather** &nbsp; [Live demo](https://navdeep-moundekar.github.io/Atmos-World-Weather/) · [Code](https://github.com/navdeep-moundekar/Atmos-World-Weather)  
-A weather dashboard built with JavaScript and Open-Meteo. Search for a city, check hourly and seven-day forecasts, and save favorite places locally.
+*React, TypeScript, Node.js, NVIDIA NIM, IndexedDB*  
+[Live demo](https://winter-aqtuyy4dr-navdeep22.vercel.app/) *(Vercel sign-in required)* · [Source code](https://github.com/navdeep-moundekar/Winter-AI)
 
-## More projects
+- Built a chat app that streams answers from NVIDIA NIM as they arrive.
+- Sent recent conversation turns with each question so users can ask follow-ups.
+- Added controls to stop a long answer or retry a failed request.
+- Rendered Markdown and highlighted code blocks with one-click copying.
+- Saved drafts and chats in IndexedDB for local search and Markdown export.
 
-- **[Winter AI](https://github.com/navdeep-moundekar/Winter-AI)** streams chat responses through NVIDIA NIM and stores searchable conversations in the browser.
-- **[LedgerX](https://github.com/navdeep-moundekar/LedgerX)** simulates bank transfers in Java and MySQL. Row locks and rollback protect account balances when transfers overlap or fail.
-- **[File Search Engine](https://github.com/navdeep-moundekar/File-Search-Engine)** indexes local files in parallel and ranks matches with TF-IDF. [Tests](https://github.com/navdeep-moundekar/File-Search-Engine/blob/main/docs/test-results.txt) cover 3,000 synthetic files and 50 concurrent searches.
-- **[CompressX](https://github.com/navdeep-moundekar/CompressX)** uses Huffman coding and CRC32 checks in Java. It compressed a [22 MB test CSV](https://github.com/navdeep-moundekar/CompressX#121-real-world-compression-and-decompression--windows-csv-test) by 25.56%.
-- **[YATA](https://github.com/navdeep-moundekar/YATA-FYP)** is my team’s final-year project. We use AI agents to review code and retest proposed security fixes.
-- **[Java Mastery](https://github.com/navdeep-moundekar/java-mastery)** collects my Java exercises on object-oriented design, data structures, and algorithms.
+### ThinkWise AI | Research and document analysis
+
+*JavaScript, Node.js, Python, pypdf, LLM APIs*  
+[Live demo](https://thinkwiseai-gilt.vercel.app/) · [Source code](https://github.com/navdeep-moundekar/ThinkWise-AI)
+
+- Built a research workspace that combines uploaded documents with web sources.
+- Extracted text from PDF, CSV, Markdown and plain text files.
+- Ranked overlapping passages by keyword relevance before sending them to the model.
+- Linked claims to document pages and web references so readers can check the evidence.
+- Added three research modes and let readers save reports as Markdown or PDF.
+
+### LeadFlow AI | Sales lead scoring
+
+*Python, FastAPI, scikit-learn, pandas, SQLite*  
+[Live demo](https://leadflow-ai-gb9h.onrender.com/) · [Source code](https://github.com/navdeep-moundekar/LeadFlow-AI)
+
+- Built a FastAPI dashboard that ranks leads by their likelihood of converting.
+- Compared logistic regression and random forests on 9,240 historical records.
+- Achieved [0.861 ROC-AUC](https://github.com/navdeep-moundekar/LeadFlow-AI/blob/main/artifacts/metrics.json) with a random forest on 1,848 held-out records.
+- Added a simulated CRM where sales staff can override a score and record the reason.
+- Tested data quality checks and approval steps for a staged model rollout.
+
+### YATA | AI-assisted application security
+
+*Python, TypeScript, Flask, Node.js, NVIDIA NIM, Docker*  
+[Source code](https://github.com/navdeep-moundekar/YATA-FYP)
+
+- Worked with my final-year project team on an AI-assisted code review tool.
+- Used separate agents to review findings, suggest patches and retest changes.
+- Tracked which issues recurred across reviews of the same repository.
+- Supported both command-line use and an interactive terminal interface.
+- Generated HTML reports that pair proposed fixes with their validation results.
+
+### CompressX | Lossless file compression
+
+*Java 17, Huffman coding, Java I/O, CRC32*  
+[Source code](https://github.com/navdeep-moundekar/CompressX)
+
+- Built a Java command-line tool that compresses and restores text and binary files.
+- Constructed a Huffman tree from byte frequencies using a priority queue.
+- Streamed data through buffers to keep memory use independent of file size.
+- Checked CRC32 values and rejected damaged archives before writing the final file.
+- Reduced a 22 MB CSV by [25.56%](https://github.com/navdeep-moundekar/CompressX#121-real-world-compression-and-decompression--windows-csv-test) and restored the original data byte for byte.
+
+### File Search Engine (FSE) | Local document search
+
+*Java 17, multithreading, inverted indexes, TF-IDF, tries*  
+[Source code](https://github.com/navdeep-moundekar/File-Search-Engine)
+
+- Built an offline search tool that scans nested folders for text files.
+- Indexed documents in parallel so repeated searches can reuse the same index.
+- Ranked matches with TF-IDF and kept the top results in a priority queue.
+- Added prefix suggestions and options to match any or all search terms.
+- Passed [20 checks](https://github.com/navdeep-moundekar/File-Search-Engine/blob/main/docs/test-results.txt), including tests with 3,000 synthetic files and 50 concurrent searches.
+
+### LedgerX | Banking transaction simulator
+
+*Java 17, JDBC, MySQL, BigDecimal, PBKDF2*  
+[Source code](https://github.com/navdeep-moundekar/LedgerX)
+
+- Built a banking simulator for deposits, withdrawals, transfers and statements.
+- Used BigDecimal to keep monetary calculations precise to the cent.
+- Committed both sides of a transfer together and rolled back failed transactions.
+- Locked account rows in a consistent order to reduce the risk of deadlocks.
+- Protected passwords with salted PBKDF2 hashes and kept account data in MySQL.
+
+## Leadership and communication
+
+**Class Representative** · First and second year · 2023–2025
+
+- Represented classmates in discussions with faculty and shared academic updates with the class.
+- Coordinated group activities, delegated responsibilities and helped classmates resolve concerns.
 
 ## Technical skills
 
@@ -37,17 +106,13 @@ A weather dashboard built with JavaScript and Open-Meteo. Search for a city, che
 
 **Backend** — FastAPI, Flask, REST APIs, async Python, SQLAlchemy, Alembic, JWT, bcrypt, Streamlit
 
-**Machine learning** — scikit-learn, XGBoost, SHAP, TensorFlow, recommendation systems
+**AI and machine learning** — scikit-learn, XGBoost, SHAP, TensorFlow, recommendation systems, RAG, AI agents, prompt engineering, Gemini, Claude, NVIDIA NIM
 
-**Applied AI** — RAG, AI agents, prompt engineering, Gemini, Claude, NVIDIA NIM
+**Data analytics** — pandas, NumPy, data cleaning, exploratory data analysis, statistics, Matplotlib, Seaborn, Power BI, Tableau, Excel
 
-**Data analysis** — pandas, NumPy, EDA, statistics, Matplotlib, Seaborn, Power BI, Tableau, Excel
+**Data and cloud** — PostgreSQL, PostGIS, MySQL, MongoDB, Supabase, Firebase, Docker, Google Cloud Run, Vercel, Render
 
-**Databases** — PostgreSQL, PostGIS, MySQL, MongoDB, Supabase, Firebase
-
-**Geospatial** — Google Maps SDK, MapLibre GL, deck.gl, GPS tracking
-
-**Cloud and tools** — Docker, Google Cloud Run, Vercel, Render, Linux, Git, Postman, Jupyter
+**Maps and tools** — Google Maps SDK, MapLibre GL, deck.gl, GPS tracking, Git, GitHub, Linux, Postman, Jupyter, Google Colab, VS Code, Eclipse
 
 ## GitHub activity
 
