@@ -3,7 +3,7 @@
 <p align="center">
   <strong><a href="https://navdeep-one.vercel.app/">Portfolio</a></strong> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/navdeep-moundekar-6537362b2/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://github.com/navdeep-moundekar/navdeep-moundekar/blob/main/Nav_Resume.pdf">Résumé (PDF)</a> &nbsp; · &nbsp;
+  <a href="https://github.com/navdeep-moundekar/navdeep-moundekar/blob/main/Navdeep_Moundekar.pdf">Résumé (PDF)</a> &nbsp; · &nbsp;
   <a href="https://www.duolingo.com/profile/Navdeep_20">Duolingo</a>
 </p>
 
